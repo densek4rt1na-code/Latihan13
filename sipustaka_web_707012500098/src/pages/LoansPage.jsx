@@ -272,7 +272,7 @@ export default function LoansPage() {
           {tab === "all" && (
             <p className="text-xs text-slate-500">
               Catatan: Mengubah atau menghapus peminjaman milik pengguna lain akan ditolak
-              oleh Laravel (HTTP 403 Forbidden).
+              oleh server (HTTP 403 Forbidden).
             </p>
           )}
         </div>
